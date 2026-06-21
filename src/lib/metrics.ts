@@ -1,7 +1,7 @@
 import { Registry, Gauge, Counter, Histogram, collectDefaultMetrics } from "prom-client";
 import { getConfig, getKeeneticCredentials, isDemoMode } from "@/lib/config";
 import { APP_VERSION } from "@/lib/version";
-import { createKeeneticClient } from "@/lib/keenetic-client";
+import { getKeeneticClient } from "@/lib/keenetic-client";
 
 // Создаём глобальный регистр для метрик (singleton)
 const globalForMetrics = globalThis as unknown as {
@@ -141,7 +141,7 @@ export async function refreshRouterMetrics(): Promise<void> {
   }
 
   try {
-    const client = createKeeneticClient(credentials);
+    const client = getKeeneticClient();
     const records = await client.getDnsRecords();
     dnsRecordsTotal.set(records.length);
     routerConnected.set(1);
