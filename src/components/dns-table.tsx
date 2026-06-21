@@ -356,9 +356,17 @@ export function DnsTable({
     }
   };
 
-  const handleRefresh = () => {
-    refresh();
-    toast.info(t.refreshing);
+  const handleRefresh = async () => {
+    const toastId = toast.loading(t.refreshing);
+    try {
+      await refresh();
+      toast.success(t.refreshSuccess, { id: toastId });
+    } catch (err) {
+      toast.error(t.refreshFailed, {
+        id: toastId,
+        description: err instanceof Error ? err.message : t.unknownError,
+      });
+    }
   };
 
 

@@ -43,6 +43,8 @@ export const en = {
   // DNS Table
   refresh: "Refresh",
   refreshing: "Refreshing data...",
+  refreshSuccess: "Data refreshed",
+  refreshFailed: "Failed to refresh data",
   exportJson: "Export to JSON",
   importJson: "Import from JSON",
   addRecord: "Add record",

@@ -45,6 +45,8 @@ export const ru: PartialTranslations = {
   // DNS Table
   refresh: "Обновить",
   refreshing: "Обновление данных...",
+  refreshSuccess: "Данные обновлены",
+  refreshFailed: "Не удалось обновить данные",
   exportJson: "Экспорт в JSON",
   importJson: "Импорт из JSON",
   addRecord: "Добавить запись",
