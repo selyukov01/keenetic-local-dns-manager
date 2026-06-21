@@ -113,7 +113,7 @@ All settings are managed via environment variables. Copy `.env.example` to `.env
 | `METRICS_AUTH_LOGIN` | no | — | Metrics auth login |
 | `METRICS_AUTH_PASSWORD` | no | — | Metrics auth password |
 | `LOG_LEVEL` | no | `info` | `debug`, `info`, `warn`, `error` |
-| `LOG_FORMAT` | no | `json` | `json` (production) · `pretty` (development) |
+| `LOG_FORMAT` | no | `json` | `json` (production), `pretty` (development) |
 
 ## 🔑 Operation Modes
 

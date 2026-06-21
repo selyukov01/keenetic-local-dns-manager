@@ -114,7 +114,7 @@ docker compose up -d
 | `METRICS_AUTH_LOGIN` | нет | — | Логин для метрик |
 | `METRICS_AUTH_PASSWORD` | нет | — | Пароль для метрик |
 | `LOG_LEVEL` | нет | `info` | `debug`, `info`, `warn`, `error` |
-| `LOG_FORMAT` | нет | `json` | `json` (продакшен) · `pretty` (разработка) |
+| `LOG_FORMAT` | нет | `json` | `json` (продакшен), `pretty` (разработка) |
 
 ## 🔑 Режимы работы
 
