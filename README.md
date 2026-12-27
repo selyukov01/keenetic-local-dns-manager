@@ -10,7 +10,7 @@
   <img src="https://img.shields.io/badge/SELYUKOV-Keenetic_DNS_Manager-white" alt="Keenetic DNS Manager" />
   <img src="https://img.shields.io/badge/React-19-blue?logo=react" alt="React" />
   <img src="https://img.shields.io/badge/Next.js-16-blue?logo=next.js" alt="Next.js" />
-  <img src="https://img.shields.io/badge/TypeScript-5-blue?logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/TypeScript-6-blue?logo=typescript&logoColor=white" alt="TypeScript" />
   <img src="https://img.shields.io/badge/License-GPLv3-green" alt="License" />
 </p>
 
