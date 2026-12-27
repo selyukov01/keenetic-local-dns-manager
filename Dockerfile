@@ -1,4 +1,4 @@
-FROM node:26-alpine3.23 AS builder
+FROM node:26-alpine3.25 AS builder
 
 WORKDIR /app
 
@@ -14,7 +14,7 @@ RUN npx next telemetry disable && \
     npm run build
 
 
-FROM node:26-alpine3.23
+FROM node:26-alpine3.25
 
 WORKDIR /app
 
